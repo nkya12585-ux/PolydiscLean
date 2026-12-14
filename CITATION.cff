@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and specify the Git commit used for verification."
+title: "PolydiscLean"
+type: software
+authors:
+  - name: "PolydiscLean contributors"
